@@ -2,63 +2,75 @@
   "items": [
     {
       "id": "001",
-      "name": "MacBook Air M3",
-      "image": "/images/item-dammy.webp",
-      "price": 164800,
-      "category": "ガジェット",
-      "description": "毎日使ってる相棒。軽くて持ち運びやすい。",
+      "name": "汝、星のごとく",
+      "image": "",
+      "price": 1760,
+      "category": "講談社",
+      "description": "瀬戸内の島で出会った男女が、家庭の事情や周囲の環境に翻弄されながらも、15年間にわたり惹かれ合い、すれ違い、そして自立した生き方を選び取っていく切ない愛の物語",
       "status": "onsale",
       "code": "MS-001",
-      "color": "ミッドナイト",
-      "size": "13インチ"
+      "color": "",
+      "size": ""
     },
     {
       "id": "002",
-      "name": "無印良品のマグカップ",
-      "image": "/images/item-dammy.webp",
-      "price": 590,
-      "category": "キッチン",
-      "description": "コーヒーもスープもこれ一つ。",
+      "name": "逢う日、花咲く",
+      "image": "",
+      "price": 671,
+      "category": "KADOKAWA",
+      "description": "心臓移植を受けた少年・ホズミが、記憶転移により夢の中でドナーの少女・葵花(あいか)に出逢い、決して実ることのない初恋と向き合う奇跡の青春恋愛小説",
       "status": "soldout",
       "code": "MS-002",
-      "color": "白",
-      "size": "約330ml"
+      "color": "",
+      "size": ""
     },
     {
       "id": "003",
-      "name": "お気に入りのスニーカー",
-      "image": "/images/item-dammy.webp",
-      "price": 12800,
-      "category": "ファッション",
-      "description": "通学からちょっとしたお出かけまで。",
+      "name": "15歳のテロリスト",
+      "image": "",
+      "price": 869,
+      "category": "KADOKAWA",
+      "description": "15歳の少年・渡辺篤人が引き起こした新宿駅爆破事件の真相を追う社会派ミステリー",
       "status": "onsale",
       "code": "MS-003",
-      "color": "ホワイト",
-      "size": "26.5cm"
+      "color": "",
+      "size": ""
     },
     {
       "id": "004",
-      "name": "文庫本セット",
-      "image": "/images/item-dammy.webp",
-      "price": 2400,
-      "category": "本",
-      "description": "去年読んで良かった本たち。",
+      "name": "透明な夜の香り",
+      "image": "",
+      "price": 770,
+      "category": "集英社",
+      "description": "元書店員の一香は、天才調香師・小川朔が暮らす古い洋館で家事手伝いのバイトを始める。人並み外れた嗅覚で人の秘密や感情を嗅ぎ分ける朔は、依頼人の望む「香り」をオーダーメイドで作る。一香はさまざまな事情を抱えた依頼人と接するうち、朔の才能ゆえの孤独と内面に触れていく",
       "status": "onsale",
       "code": "MS-004",
-      "color": "カバー各色",
-      "size": "文庫判"
+      "color": "",
+      "size": ""
     },
     {
       "id": "005",
-      "name": "コーヒードリッパー",
-      "image": "/images/item-dammy.webp",
-      "price": 1800,
-      "category": "キッチン",
-      "description": "朝のルーティンに欠かせない道具。",
+      "name": "カラフル",
+      "image": "",
+      "price": 759,
+      "category": "文春",
+      "description": "生前の罪で輪廻の輪から外れた主人公の魂が、自殺を図った中学3年生「小林真」の体にホームステイし、自身の罪を思い出すために人生をやり直す物語",
       "status": "onsale",
       "code": "MS-005",
-      "color": "クリア",
-      "size": "1〜2杯用"
+      "color": "",
+      "size": ""
+    },
+    {
+      "id": "006",
+      "name": "北上症候群",
+      "image": "",
+      "price": 759,
+      "category": "実業之日本社",
+      "description": "失業と遠距離恋愛の破局危機に直面した主人公の琴葉が、神戸から寝台特急で恋人が住む札幌へと向かう道中で、訳ありの乗客たちとの出会いを通じて自身の心を見つめ直すハートウォーミングな旅の物語",
+      "status": "onsale",
+      "code": "MS-006",
+      "color": "",
+      "size": ""
     }
   ]
 }
