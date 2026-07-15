@@ -1,8 +1,7 @@
 import { Link } from "react-router-dom";
 
-export default function Header() {
-  const cartCount = 0;
-
+export default function Header({ cart }) {
+  const cartCount = cart.total;
   return (
     <header className="site-header">
       <div className="site-header__inner">
@@ -12,6 +11,7 @@ export default function Header() {
         <nav className="site-header__nav">
           <Link to="/">home</Link>
           <Link to="/about">about</Link>
+          <Link to="/favorites">favorites</Link>
         </nav>
         <Link to="/cart" className="site-header__cart" aria-label="カート">
           <span className="site-header__cart-icon" aria-hidden="true">🛒</span>
